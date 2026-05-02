@@ -4,7 +4,9 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region CASE STUDY: EventHub
+
+            #endregion
         }
     }
 }
